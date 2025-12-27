@@ -1,0 +1,17 @@
+==============================
+Health Check: Sat Dec 27 07:51:07 UTC 2025
+CPU Load:
+ 07:51:07 up 14 min,  1 user,  load average: 0.00, 0.00, 0.01
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           957Mi       343Mi       390Mi       884Ki       380Mi       614Mi
+Swap:             0B          0B          0B
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       6.8G  1.8G  5.0G  27% /
+tmpfs           479M     0  479M   0% /dev/shm
+tmpfs           192M  872K  191M   1% /run
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/xvda16     881M   89M  730M  11% /boot
+/dev/xvda15     105M  6.2M   99M   6% /boot/efi
+tmpfs            96M   12K   96M   1% /run/user/1000
